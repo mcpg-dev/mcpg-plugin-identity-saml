@@ -41,7 +41,7 @@ use mcpg_plugin_protocol::{
 };
 use mcpg_plugin_sdk::declare_plugin;
 use mcpg_plugin_sdk::ffi::SyncIdentityResolver;
-use rsa::RsaPublicKey;
+use rsa::PublicKey as RsaPublicKey;
 use serde_json::Value;
 use time::{Duration, OffsetDateTime};
 use tracing::{debug, info_span, warn};

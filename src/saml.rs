@@ -5,7 +5,7 @@
 use std::collections::BTreeMap;
 
 use libxml::tree::Node;
-use rsa::RsaPublicKey;
+use rsa::PublicKey as RsaPublicKey;
 use time::{Duration, OffsetDateTime, format_description::well_known::Rfc3339};
 
 use crate::dsig;
